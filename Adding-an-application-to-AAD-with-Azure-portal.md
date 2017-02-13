@@ -4,7 +4,7 @@
 * Follow the prompts and create a new application.
 > For Web Applications, provide the Sign-On URL, which is the base URL of your app, where users can sign in e.g https://localhost:44300.
 > For Native Applications, provide a Redirect URI, which Azure AD uses to return token responses. Enter a value specific to your application, .e.g http://MyFirstAADApp
-![AddApplication](https://github.com/KundanaP/EDU-SSO/wiki/Images/AppApplication.png)
+![AddApplication](https://github.com/KundanaP/EDU-SSO/wiki/Images/AddApplication.png)
 * Once completed, the app registration appears in the list.
 [!CompleteAppRegistration](https://github.com/KundanaP/EDU-SSO/wiki/Images/CompleteAppRegistration.png)
 * Click All settings
