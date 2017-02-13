@@ -1,6 +1,8 @@
 * Sign into the Azure Portal: https://portal.azure.com/ using the admin account of the EDU Tenant.
 * Click Azure Active Directory -> App registrations -> +Add
+
 [!Add](](https://github.com/KundanaP/EDU-SSO/wiki/Images/AppRegistration.png)
+
 * Follow the prompts and create a new application.
 > For Web Applications, provide the Sign-On URL, which is the base URL of your app, where users can sign in e.g https://localhost:44300.
 > For Native Applications, provide a Redirect URI, which Azure AD uses to return token responses. Enter a value specific to your application, .e.g http://MyFirstAADApp
