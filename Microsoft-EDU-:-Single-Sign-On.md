@@ -7,7 +7,7 @@ Azure Active Directory (Azure AD) is Microsoft’s multi-tenant cloud based dire
 
 * [Azure AD Capabilities and Benefits](https://github.com/KundanaP/EDU-SSO/wiki/Azure-AD-Capabilities-and-benefits)
 * [Chose the right Auth Protocol](https://github.com/KundanaP/EDU-SSO/wiki/Auth-Protocols)
-* [Common Application Types for EDU] (https://github.com/KundanaP/EDU-SSO/wiki/Application-Types-and-Scenarios)
-* [Chose the Authentication scenario](https://github.com/KundanaP/EDU-SSO/wiki/Key-Auth-Scenarios-for-EDU-Apps)
+* [Chose the type of the EDU Application you are implementing] (https://github.com/KundanaP/EDU-SSO/wiki/Application-Types-and-Scenarios)
+* [Chose the Authentication mechanism application for your scenario](https://github.com/KundanaP/EDU-SSO/wiki/Key-Auth-Scenarios-for-EDU-Apps)
 * [Implement Auth using the Sample Code for SSO]()
 * [Add Application to Azure AAD](https://github.com/KundanaP/EDU-SSO/wiki/Adding-an-application-to-AAD-with-Azure-portal)
