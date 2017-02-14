@@ -8,11 +8,12 @@ Azure Active Directory (Azure AD) is Microsoft’s multi-tenant cloud based dire
 If you are new to Azure Active Directory here are some getting started links:
 
 * [Learn about Azure AD Capabilities and Benefits](https://github.com/KundanaP/EDU-SSO/wiki/Azure-AD-Capabilities-and-benefits)
-* [Choose the right Auth Protocol](https://github.com/KundanaP/EDU-SSO/wiki/Auth-Protocols)
+* [Think about the Auth Workflow in your app](https://github.com/KundanaP/EDU-SSO/wiki/Key-Auth-Scenarios-for-EDU-Apps)
+
 
 If you are ready to implement SSO with Azure AD, follow the steps below:
 
-* [Choose the type of the EDU Application you are implementing] (https://github.com/KundanaP/EDU-SSO/wiki/Application-Types-and-Scenarios)
-* [Choose the Authentication mechanism application for your scenario](https://github.com/KundanaP/EDU-SSO/wiki/Key-Auth-Scenarios-for-EDU-Apps)
+* [Choose your app type] (https://github.com/KundanaP/EDU-SSO/wiki/Application-Types-and-Scenarios)
+* [Choose the right Auth Protocol](https://github.com/KundanaP/EDU-SSO/wiki/Auth-Protocols)
 * [Implement Auth using the Sample Code for SSO]()
 * [Add Application to Azure AAD](https://github.com/KundanaP/EDU-SSO/wiki/Adding-an-application-to-AAD-with-Azure-portal)
